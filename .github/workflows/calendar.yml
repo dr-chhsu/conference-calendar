@@ -5,19 +5,18 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: conference-calendar-publish
   cancel-in-progress: false
 jobs:
-  publish:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      manifest: ${{ steps.manifest.outputs.manifest }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v5
@@ -39,10 +38,104 @@ jobs:
             git commit -m 'Update official conference calendar sources'
             git push
           fi
+      - name: Record the generated version and feed checksums
+        id: manifest
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+
+          public = Path("public")
+          names = ("all", "subsidized", "deadlines", "subsidized-deadlines",
+                   "reminders", "subsidized-reminders")
+          status = (public / "status.json").read_bytes()
+          checksums = {"status.json": hashlib.sha256(status).hexdigest()}
+          for name in names:
+              path = f"{name}.ics"
+              checksums[path] = hashlib.sha256((public / path).read_bytes()).hexdigest()
+          manifest = {"built_at": json.loads(status)["built_at"], "checksums": checksums}
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print("manifest=" + json.dumps(manifest, separators=(",", ":")), file=output)
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for this run's Pages artifact to be visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in {1..10}; do
+            if count=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages" \
+              --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false and .size_in_bytes > 0)] | length'); then
+              case "$count" in
+                1) echo "Pages artifact is visible for run ${GITHUB_RUN_ID}."; exit 0 ;;
+                0) ;;
+                *) echo "::error::Expected one Pages artifact, got $count"; exit 1 ;;
+              esac
+            fi
+            if [ "$attempt" -lt 10 ]; then sleep 5; fi
+          done
+          echo "::error::This run's Pages artifact did not become visible in time."
+          exit 1
       - name: Publish subscription feeds
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify the published version and all six subscriptions
+        timeout-minutes: 5
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_MANIFEST: ${{ needs.build.outputs.manifest }}
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import time
+          from urllib.parse import urlencode, urljoin, urlsplit
+          from urllib.request import Request, urlopen
+
+          manifest = json.loads(os.environ["EXPECTED_MANIFEST"])
+          base = os.environ["PAGE_URL"].rstrip("/") + "/"
+          if urlsplit(base).scheme != "https" or not urlsplit(base).hostname:
+              raise SystemExit(f"Unexpected Pages URL: {base!r}")
+
+          for attempt in range(1, 11):
+              try:
+                  query = urlencode({"publish-check": (
+                      f'{os.environ["GITHUB_RUN_ID"]}-{os.environ["GITHUB_RUN_ATTEMPT"]}-{attempt}'
+                  )})
+                  for path, expected in manifest["checksums"].items():
+                      request = Request(urljoin(base, path) + "?" + query,
+                                        headers={"Cache-Control": "no-cache"})
+                      with urlopen(request, timeout=10) as response:
+                          if response.status != 200:
+                              raise ValueError(f"{path}: HTTP {response.status}")
+                          actual = response.read(8_000_001)
+                      if path == "status.json":
+                          built_at = json.loads(actual).get("built_at")
+                          if built_at != manifest["built_at"]:
+                              raise ValueError(f"Live built_at {built_at!r}; expected {manifest['built_at']!r}")
+                      if hashlib.sha256(actual).hexdigest() != expected:
+                          raise ValueError(f"{path}: live content differs from this build")
+                  print(f"Verified build {manifest['built_at']} and all six public feeds.")
+                  break
+              except (OSError, ValueError) as exc:
+                  print(f"Verification attempt {attempt}: {exc}", flush=True)
+                  if attempt == 10:
+                      raise SystemExit("Pages has not served this build and all six subscriptions.") from exc
+                  time.sleep(5)
+          PY
