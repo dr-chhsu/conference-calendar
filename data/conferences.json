@@ -252,14 +252,14 @@
       {
         "id": "abstract",
         "label": "摘要投稿截止",
-        "date": "2026-12-15",
+        "date": "2027-01-05",
         "time": null,
         "timezone": null,
         "status": "official",
         "sources": [
           "https://www.sg-bcc.org/"
         ],
-        "verified_at": "2026-09-13"
+        "verified_at": "2026-12-18"
       }
     ],
     "monitor_urls": [

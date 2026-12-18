@@ -2106,18 +2106,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:703e77f481c9e6291446a8b0e77fa79e@gs-conference-calendar
-DTSTAMP:20260913T043939Z
+DTSTAMP:20261218T052837Z
 CREATED:20260913T035819Z
-LAST-MODIFIED:20260913T043939Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
+LAST-MODIFIED:20261218T052837Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:St. Gallen 2027｜摘要投稿截止
 DESCRIPTION:領域：Breast\n會議：St. Gallen 2027\n地點：Vienna\, Au
  stria\n院內補助：未列於提供的名單\n資料狀態：官方資
- 料已核對\n截止日期：2026-12-15；未公告確切時間，全天
+ 料已核對\n截止日期：2027-01-05；未公告確切時間，全天
  顯示不代表可等到台灣午夜。\n來源：https://www.sg-bcc.org/\
- n日期核對紀錄：2026-09-13\n備註：Biennial
+ n日期核對紀錄：2026-12-18\n備註：Biennial
 LOCATION:Vienna\, Austria
 CATEGORIES:Breast,deadline
 STATUS:CONFIRMED
@@ -2146,17 +2146,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:09d8469f7c2f7da9b55f43bd45e54a32@gs-conference-calendar
-DTSTAMP:20260914T083928Z
+DTSTAMP:20261218T052837Z
 CREATED:20260913T035819Z
-LAST-MODIFIED:20260914T083928Z
-SEQUENCE:2
+LAST-MODIFIED:20261218T052837Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270321
 SUMMARY:St. Gallen 2027 開會
 DESCRIPTION:領域：Breast\n會議：St. Gallen 2027\n地點：Vienna\, Au
  stria\n院內補助：未列於提供的名單\n資料狀態：官方資
- 料已核對\n投稿補充紀錄：2026/12/15\n摘要投稿截止：2026-1
- 2-15   (官方資料已核對)\n來源：https://www.sg-bcc.org/\n日期
+ 料已核對\n投稿補充紀錄：2026/12/15\n摘要投稿截止：2027-0
+ 1-05   (官方資料已核對)\n來源：https://www.sg-bcc.org/\n日期
  核對紀錄：2026-09-13\n備註：Biennial
 LOCATION:Vienna\, Austria
 CATEGORIES:Breast,meeting

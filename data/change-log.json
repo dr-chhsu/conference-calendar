@@ -1,0 +1,32 @@
+[
+  {
+    "at": "2026-12-18T05:28:37.689443+00:00",
+    "record": "st-gallen-2027",
+    "kind": "deadline",
+    "before": {
+      "id": "abstract",
+      "label": "摘要投稿截止",
+      "date": "2026-12-15",
+      "time": null,
+      "timezone": null,
+      "status": "official",
+      "sources": [
+        "https://www.sg-bcc.org/"
+      ],
+      "verified_at": "2026-09-13"
+    },
+    "after": {
+      "id": "abstract",
+      "label": "摘要投稿截止",
+      "date": "2027-01-05",
+      "time": null,
+      "timezone": null,
+      "status": "official",
+      "sources": [
+        "https://www.sg-bcc.org/"
+      ],
+      "verified_at": "2026-12-18"
+    },
+    "source": "https://www.sg-bcc.org/"
+  }
+]

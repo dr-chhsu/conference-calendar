@@ -1104,18 +1104,18 @@ URL:https://surgonc.org/events/sso-annual-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:cf2deaa11ee007c5511eaea35197a14a@gs-conference-calendar
-DTSTAMP:20260913T043939Z
+DTSTAMP:20261218T052837Z
 CREATED:20260913T035819Z
-LAST-MODIFIED:20260913T043939Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+LAST-MODIFIED:20261218T052837Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
 SUMMARY:St. Gallen 2027｜摘要投稿截止前 1 天
 DESCRIPTION:領域：Breast\n會議：St. Gallen 2027\n地點：Vienna\, Au
  stria\n院內補助：未列於提供的名單\n資料狀態：官方資
- 料已核對\n截止日期：2026-12-15；未公告確切時間，全天
+ 料已核對\n截止日期：2027-01-05；未公告確切時間，全天
  顯示不代表可等到台灣午夜。\n來源：https://www.sg-bcc.org/\
- n日期核對紀錄：2026-09-13\n備註：Biennial
+ n日期核對紀錄：2026-12-18\n備註：Biennial
 LOCATION:Vienna\, Austria
 CATEGORIES:Breast,reminder
 STATUS:CONFIRMED
@@ -1124,18 +1124,18 @@ URL:https://www.sg-bcc.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad9bd2110d459a2b50b0e1112168a865@gs-conference-calendar
-DTSTAMP:20260913T043939Z
+DTSTAMP:20261218T052837Z
 CREATED:20260913T035819Z
-LAST-MODIFIED:20260913T043939Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+LAST-MODIFIED:20261218T052837Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 SUMMARY:St. Gallen 2027｜摘要投稿截止前 14 天
 DESCRIPTION:領域：Breast\n會議：St. Gallen 2027\n地點：Vienna\, Au
  stria\n院內補助：未列於提供的名單\n資料狀態：官方資
- 料已核對\n截止日期：2026-12-15；未公告確切時間，全天
+ 料已核對\n截止日期：2027-01-05；未公告確切時間，全天
  顯示不代表可等到台灣午夜。\n來源：https://www.sg-bcc.org/\
- n日期核對紀錄：2026-09-13\n備註：Biennial
+ n日期核對紀錄：2026-12-18\n備註：Biennial
 LOCATION:Vienna\, Austria
 CATEGORIES:Breast,reminder
 STATUS:CONFIRMED
@@ -1144,18 +1144,18 @@ URL:https://www.sg-bcc.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:83c26903249381ccdff9d79f5dfcb43c@gs-conference-calendar
-DTSTAMP:20260913T043939Z
+DTSTAMP:20261218T052837Z
 CREATED:20260913T035819Z
-LAST-MODIFIED:20260913T043939Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
+LAST-MODIFIED:20261218T052837Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 SUMMARY:St. Gallen 2027｜摘要投稿截止前 30 天
 DESCRIPTION:領域：Breast\n會議：St. Gallen 2027\n地點：Vienna\, Au
  stria\n院內補助：未列於提供的名單\n資料狀態：官方資
- 料已核對\n截止日期：2026-12-15；未公告確切時間，全天
+ 料已核對\n截止日期：2027-01-05；未公告確切時間，全天
  顯示不代表可等到台灣午夜。\n來源：https://www.sg-bcc.org/\
- n日期核對紀錄：2026-09-13\n備註：Biennial
+ n日期核對紀錄：2026-12-18\n備註：Biennial
 LOCATION:Vienna\, Austria
 CATEGORIES:Breast,reminder
 STATUS:CONFIRMED
@@ -1164,18 +1164,18 @@ URL:https://www.sg-bcc.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:28294555390f31fa36a38daaa160af72@gs-conference-calendar
-DTSTAMP:20260913T043939Z
+DTSTAMP:20261218T052837Z
 CREATED:20260913T035819Z
-LAST-MODIFIED:20260913T043939Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+LAST-MODIFIED:20261218T052837Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
 SUMMARY:St. Gallen 2027｜摘要投稿截止前 7 天
 DESCRIPTION:領域：Breast\n會議：St. Gallen 2027\n地點：Vienna\, Au
  stria\n院內補助：未列於提供的名單\n資料狀態：官方資
- 料已核對\n截止日期：2026-12-15；未公告確切時間，全天
+ 料已核對\n截止日期：2027-01-05；未公告確切時間，全天
  顯示不代表可等到台灣午夜。\n來源：https://www.sg-bcc.org/\
- n日期核對紀錄：2026-09-13\n備註：Biennial
+ n日期核對紀錄：2026-12-18\n備註：Biennial
 LOCATION:Vienna\, Austria
 CATEGORIES:Breast,reminder
 STATUS:CONFIRMED
