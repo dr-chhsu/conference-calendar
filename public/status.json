@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-31T06:30:39.009867+00:00",
+  "built_at": "2027-01-01T07:00:08.090509+00:00",
   "series": 42,
   "editions": 59,
   "counts": {
@@ -12,7 +12,7 @@
   },
   "meeting_verified": 35,
   "deadline_verified": 12,
-  "monitor_last_run": "2026-12-31T06:30:39.009867+00:00",
+  "monitor_last_run": "2027-01-01T07:00:08.090509+00:00",
   "monitor_summary": {
     "sources": 57,
     "success": 49,
@@ -44,6 +44,21 @@
       "message": "curl: (22) The requested URL returned error: 403"
     },
     {
+      "type": "page_changed",
+      "url": "https://amee.org/events/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=SATWJIGK",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.ahpba.org/future-meetings/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
       "type": "fetch_failed",
       "url": "https://www.asco.org/gi",
       "message": "curl: (22) The requested URL returned error: 403"
@@ -59,14 +74,69 @@
       "message": "curl: (22) The requested URL returned error: 403"
     },
     {
-      "type": "fetch_failed",
-      "url": "https://www.ills2027.com/",
-      "message": "Empty page or anti-bot response; last good dates retained"
+      "type": "page_changed",
+      "url": "https://www.esmo.org/meeting-calendar/esmo-congress-2026",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.esmo.org/meeting-calendar/esmo-congress-2027",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.esmo.org/meeting-calendar/esmo-gastrointestinal-cancers-congress-2027",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.eurothyroid.com/events/48th-annual-meeting-of-the-european-thyroid-association.html",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
     },
     {
       "type": "fetch_failed",
       "url": "https://www.duesseldorfcongress.de/en/dusseldorf-congress-brings-international-eaes-2027-surgical-congress-to-the-state-capital/",
       "message": "curl: (22) The requested URL returned error: 404"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.academicsurgicalcongress.org/abstract-submission-guidelines/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "fetch_failed",
+      "url": "https://www.ills2027.com/",
+      "message": "Empty page or anti-bot response; last good dates retained"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.gbcc.kr/main.asp",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.thyroid.org/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.sages.org/meetings/abstracts/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
+    },
+    {
+      "type": "page_changed",
+      "url": "https://www.sages2027.org/",
+      "message": "官方頁面內容變更；可辨識日期會經雙次確認後套用，其餘內容需檢視。"
     },
     {
       "type": "parser_review",
@@ -118,12 +188,6 @@
     },
     {
       "type": "parser_review",
-      "record": "gbcc-2027",
-      "url": "https://www.gbcc.kr/main.asp",
-      "message": "Expected one unambiguous date; found 2"
-    },
-    {
-      "type": "parser_review",
       "record": "amee-2027",
       "url": "https://amee.org/events/",
       "message": "Expected one unambiguous date; found 0"
@@ -143,12 +207,6 @@
     {
       "type": "discovered_link",
       "url": "https://academicsurgicalcongress.us/cb/cf/access/log_in_inline_check.cfm?ref_url=academicsurgicalcongress.us/abstracts/submissions/dashboard.cfm",
-      "source": "https://academicsurgicalcongress.us/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://academicsurgicalcongress.us/cdn-cgi/l/email-protection#52212722223d20261233313336373f3b31212720353b31333e313d3c35203721217c27216d212730383731266f",
       "source": "https://academicsurgicalcongress.us/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
@@ -233,7 +291,49 @@
     {
       "type": "discovered_link",
       "url": "https://aphs2026.jp/ap/program_abstracts.pdf",
-      "source": "https://aphs2026.jp/ap/call-for-papers.html",
+      "source": "https://aphs2026.jp/ap/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/call-for-participants-research-sandpit/",
+      "source": "https://eaes.eu/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/event/ddcrs2027/",
+      "source": "https://eaes.eu/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/event/nextgen-surgery-2027-global-medicine-robotic-surgery-digital-health-minimally-invasive-techniques/",
+      "source": "https://eaes.eu/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/eaes-annual-congress/abstracts/",
+      "source": "https://eaes.eu/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/news/call-for-research-grants/",
+      "source": "https://eaes.eu/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/tag/call-for-research-grants/",
+      "source": "https://eaes.eu/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eaes.eu/news/call-for-fellowship/",
+      "source": "https://eaes.eu/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -252,6 +352,24 @@
       "type": "discovered_link",
       "url": "https://asmbs.org/professional-development/meetings-of-interest/meeting-of-interest-submission-form/",
       "source": "https://asmbs.org/professional-development/meetings-of-interest/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eahpba.org/hamburg-congress-2027/",
+      "source": "https://eahpba.org/education-and-training/congress/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "http://www.aphpba2027.com",
+      "source": "https://eahpba.org/education-and-training/congress/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://eahpba.org/wp-content/uploads/2024/12/Congress-Manual-and-Procedures-for-2029-Final.pdf",
+      "source": "https://eahpba.org/education-and-training/congress/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -322,86 +440,128 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/call-for-participants-research-sandpit/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/organising_committee.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/event/ddcrs2027/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/documents/CenMED Lifetime Achievement Award.pdf",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/event/nextgen-surgery-2027-global-medicine-robotic-surgery-digital-health-minimally-invasive-techniques/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/documents/MILES-Award.pdf",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/eaes-annual-congress/abstracts/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/documents/20th APMEC 2023 Commendation Award.pdf",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/news/call-for-research-grants/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/past_apmec.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/tag/call-for-research-grants/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/photo_gallery.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eaes.eu/news/call-for-fellowship/",
-      "source": "https://eaes.eu/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/contact_us.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://amee.org/events/amee-2027/",
-      "source": "https://amee.org/events/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/programs.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://amee.org/events/amee-2027/registration/",
-      "source": "https://amee.org/events/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/speakers.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://amee.org/events/amee-2027/registration/venue-and-location/",
-      "source": "https://amee.org/events/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/register.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://amee.org/events/amee-2027/registration/travel-and-accommodation/",
-      "source": "https://amee.org/events/",
+      "url": "https://inetapps.nus.edu.sg/apmec/abstract/",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eahpba.org/hamburg-congress-2027/",
-      "source": "https://eahpba.org/education-and-training/congress/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/oral_presentation_guidelines.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "http://www.aphpba2027.com",
-      "source": "https://eahpba.org/education-and-training/congress/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/trade_exhibition.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://eahpba.org/wp-content/uploads/2024/12/Congress-Manual-and-Procedures-for-2029-Final.pdf",
-      "source": "https://eahpba.org/education-and-training/congress/",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/conference_info.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/accommodation.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/visitor_guide.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/visa_application.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/social_programme.html",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://icsevents.eventsair.com/apmec-2027/regnew",
+      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://kwcs.jp/99jgca/abstracts.html",
+      "source": "https://kwcs.jp/99jgca/e-outl.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://www.japanican.com/search?region=763&checkIn=2027-3-24&checkOut=2027-3-27&cid=1918451&tag=21660799jgca",
+      "source": "https://kwcs.jp/99jgca/e-outl.html",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -556,138 +716,6 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/organising_committee.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/documents/CenMED Lifetime Achievement Award.pdf",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/documents/MILES-Award.pdf",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/documents/20th APMEC 2023 Commendation Award.pdf",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/past_apmec.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/photo_gallery.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/contact_us.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/programs.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/speakers.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/register.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://inetapps.nus.edu.sg/apmec/abstract/",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/oral_presentation_guidelines.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/trade_exhibition.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/conference_info.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/accommodation.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/visitor_guide.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/visa_application.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/social_programme.html",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://icsevents.eventsair.com/apmec-2027/regnew",
-      "source": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://kwcs.jp/99jgca/abstracts.html",
-      "source": "https://kwcs.jp/99jgca/e-outl.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.japanican.com/search?region=763&checkIn=2027-3-24&checkOut=2027-3-27&cid=1918451&tag=21660799jgca",
-      "source": "https://kwcs.jp/99jgca/e-outl.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://plaza.umin.ac.jp/jsme/eng/activities/apmec2027.html#wrap",
-      "source": "https://plaza.umin.ac.jp/jsme/eng/activities/apmec2027.html",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
       "url": "https://sabcs.org/late-breaking-abstracts/",
       "source": "https://sabcs.org/media/future-symposia/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
@@ -754,6 +782,12 @@
     },
     {
       "type": "discovered_link",
+      "url": "https://plaza.umin.ac.jp/jsme/eng/activities/apmec2027.html#wrap",
+      "source": "https://plaza.umin.ac.jp/jsme/eng/activities/apmec2027.html",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
       "url": "https://surgonc.org/about-sso/sso-presidential-updates-2026-2027/",
       "source": "https://surgonc.org/events/sso-annual-meeting/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
@@ -808,32 +842,80 @@
     },
     {
       "type": "discovered_link",
+      "url": "https://europeanherniasociety.eu/ehs2027/#content",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
       "url": "https://europeanherniasociety.eu/ehs2027/programme/",
-      "source": "https://europeanherniasociety.eu/",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
       "url": "https://europeanherniasociety.eu/ehs2027/registration-hotel/",
-      "source": "https://europeanherniasociety.eu/",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
       "url": "https://europeanherniasociety.eu/ehs2027/abstracts/",
-      "source": "https://europeanherniasociety.eu/",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
       "url": "https://europeanherniasociety.eu/ehs2027/sponsor-exhibitor/",
-      "source": "https://europeanherniasociety.eu/",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
       "url": "https://europeanherniasociety.eu/ehs2027/social-events/",
-      "source": "https://europeanherniasociety.eu/",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://europeanherniasociety.eu/wp-content/uploads/2026/08/EHS_Sponsor_Manual_2027.pdf",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://europeanherniasociety.eu/ehs2027/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIxNTUyIiwidG9nZ2xlIjpmYWxzZX0%3D",
+      "source": "https://europeanherniasociety.eu/ehs2027/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://thyroid.joynmeeting.com/conference/abstract-submissions",
+      "source": "https://thyroid.joynmeeting.com/conference/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://amee.org/events/amee-2027/",
+      "source": "https://amee.org/events/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://amee.org/events/amee-2027/registration/",
+      "source": "https://amee.org/events/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://amee.org/events/amee-2027/registration/venue-and-location/",
+      "source": "https://amee.org/events/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://amee.org/events/amee-2027/registration/travel-and-accommodation/",
+      "source": "https://amee.org/events/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -868,30 +950,6 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://europeanherniasociety.eu/ehs2027/#content",
-      "source": "https://europeanherniasociety.eu/ehs2027/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://europeanherniasociety.eu/wp-content/uploads/2026/08/EHS_Sponsor_Manual_2027.pdf",
-      "source": "https://europeanherniasociety.eu/ehs2027/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://europeanherniasociety.eu/ehs2027/#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIxNTUyIiwidG9nZ2xlIjpmYWxzZX0%3D",
-      "source": "https://europeanherniasociety.eu/ehs2027/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://thyroid.joynmeeting.com/conference/abstract-submissions",
-      "source": "https://thyroid.joynmeeting.com/conference/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
       "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=SATWJIGK#main_heading",
       "source": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=SATWJIGK",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
@@ -916,20 +974,20 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=JVTOCTDG",
-      "source": "https://www.americanherniasociety.org/meetings",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
       "url": "https://thyroidworldcongress.com/wctc-2027-post-congress-normandy-tour/",
-      "source": "https://thyroidworldcongress.com/",
+      "source": "https://thyroidworldcongress.com/abstracts/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
       "url": "https://na.eventscloud.com/eSites/wctc2027/Homepage",
       "source": "https://thyroidworldcongress.com/abstracts/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=JVTOCTDG",
+      "source": "https://www.americanherniasociety.org/meetings",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -1042,12 +1100,6 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://www.academicsurgicalcongress.org/cdn-cgi/l/email-protection#620a070b060b220303111710054c0d1005",
-      "source": "https://www.academicsurgicalcongress.org/abstract-submission-guidelines/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
       "url": "https://www.academicsurgicalcongress.org/abstract-submission-guidelines/?share=twitter",
       "source": "https://www.academicsurgicalcongress.org/abstract-submission-guidelines/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
@@ -1060,26 +1112,8 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://www.ifso.com/pdf/abstract-book-ifso-2024-melbourne.pdf",
-      "source": "https://www.ifso.com/world-congress/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.ifso.com/pdf/ifso-naples-call-for-abstract-2023-new.pdf",
-      "source": "https://www.ifso.com/world-congress/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.ifso.com/pdf/abstract-book-ifso-2023-naples.pdf",
-      "source": "https://www.ifso.com/world-congress/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.ifso.com/pdf/abstract-book-ifso-2022-miami.pdf",
-      "source": "https://www.ifso.com/world-congress/",
+      "url": "https://www.igca.info/news/jun2026_03.html#igcc2027a",
+      "source": "https://www.igca.info/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -1222,8 +1256,8 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://www.igca.info/news/jun2026_03.html#igcc2027a",
-      "source": "https://www.igca.info/",
+      "url": "https://www.sages.org/meetings/etabstracts/",
+      "source": "https://www.sages.org/meetings/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -1360,14 +1394,20 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://gbcc.kr/Contents?LoadPage=SpecialProgram_2027&Tab=SVP",
+      "url": "https://www.c-linkage.co.jp/jbcs2027/en/",
       "source": "https://www.gbcc.kr/main.asp",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://www.c-linkage.co.jp/jbcs2027/en/",
-      "source": "https://www.gbcc.kr/main.asp",
+      "url": "https://www.kingca.org/?pmode=abstracts",
+      "source": "https://www.kingca.org/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://cdn.medsoft.co.kr/208/data/2026/KINGCA_WEEK_2026_Abstract_Book_FINAL.pdf",
+      "source": "https://www.kingca.org/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -1408,20 +1448,20 @@
     },
     {
       "type": "discovered_link",
-      "url": "https://www.sages.org/meetings/etabstracts/",
-      "source": "https://www.sages.org/meetings/",
+      "url": "https://www.sages.org/meetings/abstracts/#genesis-content",
+      "source": "https://www.sages.org/meetings/abstracts/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://www.kingca.org/?pmode=abstracts",
-      "source": "https://www.kingca.org/",
+      "url": "https://www.sages.org/meetings/abstracts/#nav-header-right",
+      "source": "https://www.sages.org/meetings/abstracts/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
       "type": "discovered_link",
-      "url": "https://cdn.medsoft.co.kr/208/data/2026/KINGCA_WEEK_2026_Abstract_Book_FINAL.pdf",
-      "source": "https://www.kingca.org/",
+      "url": "https://www.sages.org/meetings/abstracts/#site-footer",
+      "source": "https://www.sages.org/meetings/abstracts/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -1476,30 +1516,6 @@
       "type": "discovered_link",
       "url": "https://www.sg-bcc.org/abstract-submission/",
       "source": "https://www.sg-bcc.org/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.sages.org/meetings/abstracts/#genesis-content",
-      "source": "https://www.sages.org/meetings/abstracts/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.sages.org/meetings/abstracts/#nav-header-right",
-      "source": "https://www.sages.org/meetings/abstracts/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.sages.org/meetings/abstracts/#site-footer",
-      "source": "https://www.sages.org/meetings/abstracts/",
-      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
-    },
-    {
-      "type": "discovered_link",
-      "url": "https://www.sages.org/cdn-cgi/l/email-protection#4536242220363220270536242220366b2a3722",
-      "source": "https://www.sages.org/meetings/abstracts/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
@@ -1584,6 +1600,30 @@
       "type": "discovered_link",
       "url": "https://www.sages2027.org",
       "source": "https://www.sages2027.org/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://www.ifso.com/pdf/abstract-book-ifso-2024-melbourne.pdf",
+      "source": "https://www.ifso.com/world-congress/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://www.ifso.com/pdf/ifso-naples-call-for-abstract-2023-new.pdf",
+      "source": "https://www.ifso.com/world-congress/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://www.ifso.com/pdf/abstract-book-ifso-2023-naples.pdf",
+      "source": "https://www.ifso.com/world-congress/",
+      "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
+    },
+    {
+      "type": "discovered_link",
+      "url": "https://www.ifso.com/pdf/abstract-book-ifso-2022-miami.pdf",
+      "source": "https://www.ifso.com/world-congress/",
       "message": "新投稿頁或後續年度連結，需確認會議身分後加入追蹤。"
     },
     {
