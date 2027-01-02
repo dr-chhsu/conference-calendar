@@ -2,168 +2,168 @@
   "pages": {
     "https://academicsurgicalcongress.us/": {
       "hash": "231db3ab9d5ea06c885dc4db31106c2093a4026b2440b7d1ec9a67e8bd2cd98c",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://academicsurgicalcongress.us/"
     },
     "https://aaes.memberclicks.net/2027-annual-meeting-home": {
       "hash": "aa5e1f687a03d5d5558a244d32c6e9228f7449cb790262d347923d6074281481",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://aaes.memberclicks.net/2027-annual-meeting-home"
     },
     "https://2026.iaesurgeons.org/": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "Empty page or anti-bot response; last good dates retained"
     },
     "https://aphpba2027.com/": {
       "hash": "08bddb19ed5213c912016a05e75a5ff8f62574adf932c27e13fd6a8332c6da7f",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://aphpba2027.com/"
     },
     "https://amee.org/events/": {
       "hash": "775f6251f2ad5a62f2d52702ef7713f925f95c64ec6258a33938909cb074b24d",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://amee.org/events/"
     },
     "https://aphs2026.jp/ap/": {
       "hash": "b2c264ca597561da66986d499b7a2470ae9ebb32745d44f887d3e6927e5d51a6",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://aphs2026.jp/ap/"
     },
     "https://asmbs.org/professional-development/meetings-of-interest/": {
       "hash": "9b324de0e13daa9a0dc8ac3fc371800eefa9a8eca60a5aa33e0793ce71ec839f",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://asmbs.org/professional-development/meetings-of-interest/"
     },
     "https://aphs2026.jp/ap/call-for-papers.html": {
       "hash": "1eb2792262b7753ad9d2be61ff349413d225799383ba9a80e24aac475463d7bc",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://aphs2026.jp/ap/call-for-papers.html"
     },
     "https://eaes.eu/": {
-      "hash": "711764975500cd738350ba4b124e0104c8b84f31580916e0ea8da158896f52e1",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "hash": "f83f5e498a2ec7cfa3a8c81ad4d8f02cf9052e48dfb2d93079a3d6c9bf4b7579",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": true,
       "final_url": "https://eaes.eu/"
     },
     "https://eahpba.org/education-and-training/congress/": {
       "hash": "707665f02e0cbe14f06b2761a8aa5327d6359a092bc8f0d0ac2958759a769222",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://eahpba.org/education-and-training/congress/"
     },
     "https://elsasociety.org/congress-2/": {
       "hash": "428e0f4ad787884340795851639095879d80b97b68e90dba85e68f6a231f8882",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://elsasociety.org/congress-2/"
     },
     "https://europeanherniasociety.eu/": {
       "hash": "7713b4b6ffe204c5df5995c93642ab52292f0d8f4e8dad1afa3c09967979e66f",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://europeanherniasociety.eu/"
     },
     "https://europeanherniasociety.eu/ehs2027/": {
       "hash": "b6df2de00f45c261803f38a4866d69ab245f13f480344610c2639a52ec77280b",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://europeanherniasociety.eu/ehs2027/"
     },
     "https://ifso2027.org/": {
       "hash": "c4dfa4b2897d29fd0a6d657ddc3d7c64b6a3c391e3fa3b02bf759a098a9905f9",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://ifso2027.org/"
     },
     "https://igcc2027.com/igcc2027": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "curl: (22) The requested URL returned error: 403"
     },
     "https://kwcs.jp/99jgca/e-outl.html": {
       "hash": "4322c3e72c772342996481f563a6cbdfc4403bd36d404a3af87c5507c91d3f44",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://kwcs.jp/99jgca/e-outl.html"
     },
     "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html": {
       "hash": "ae6dde883f1eba17a200c23bb34e6e3a8fad0f6a1f2f3177bb434e21274d863b",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://medicine.nus.edu.sg/cenmed/sites/apmec2027/index.html"
     },
     "https://plaza.umin.ac.jp/jsme/eng/activities/apmec2027.html": {
       "hash": "a537ccbd0090680d33a558f99804991a7491dfc9edd0b4015fd41e349e8e2c47",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://plaza.umin.ac.jp/jsme/eng/activities/apmec2027.html"
     },
     "https://sabcs.org/abstracts/": {
       "hash": "228f813f38b2e9149578ecafdfccfded2f83d3851c2c5b05e567a986e1aaa035",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://sabcs.org/abstracts/"
     },
     "https://sabcs.org/media/future-symposia/": {
       "hash": "4abc7acb2e62bb849173aee7977d1b5054f7e5b4fe073f020667a60ebf3c3151",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://sabcs.org/media/future-symposia/"
     },
     "https://surgonc.org/events/sso-annual-meeting/": {
       "hash": "2329f0d8a0988d94c8e50ac68b1d76dc0ea8e6d49a39580718c832100eaece44",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://surgonc.org/events/sso-annual-meeting/"
     },
     "https://thyroid.joynmeeting.com/conference/": {
       "hash": "fea81ac777cbf1de7c37cdc5f3331ea8156527dd34a1d606cb923dcc5e34c26a",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://thyroid.joynmeeting.com/conference/"
@@ -171,270 +171,270 @@
     "https://www.aamc.org/learn-network/learn-serve-lead": {
       "hash": "ad085e89b2f1e28ba8f54028033d9fc53e6cf46a60d034722b105cfe66e07f8e",
       "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
-      "error": null,
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
+      "error": "Empty page or anti-bot response; last good dates retained",
       "changed": false,
       "final_url": "https://www.aamc.org/learn-network/learn-serve-lead"
     },
     "https://thyroidworldcongress.com/": {
       "hash": "e9b49d643beaca31cd5b61757142e9e03dda9731dff1729606baa909003a3d8b",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://thyroidworldcongress.com/"
     },
     "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=SATWJIGK": {
       "hash": "517c8f2f60974ccc4f969cbe2432ccb8fa4f794818df33fabfead1f6129c1392",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=SATWJIGK"
     },
     "https://www.academicsurgicalcongress.org/abstract-submission-guidelines/": {
       "hash": "cc10faf50d7d877a76b813dada0be62d31050194e5ffb25499ce64fef11885d7",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.academicsurgicalcongress.org/abstract-submission-guidelines/"
     },
     "https://www.ahpba.org/future-meetings/": {
       "hash": "c143539e4dbe20261b361e98df682ac67adc3119752c2e779045d4d27ebbba16",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.ahpba.org/future-meetings/"
     },
     "https://www.americanherniasociety.org/meetings": {
       "hash": "28cbfc7d91623a6a7f48d0fae772d1a0ee0b71c9e7ba64e277a2e40e76e2aecb",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.americanherniasociety.org/meetings"
     },
     "https://www.asco.org/gi": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "curl: (22) The requested URL returned error: 403"
     },
     "https://www.asco.org/gi/abstracts-presentations/submission-details/requirements": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "curl: (22) The requested URL returned error: 403"
     },
     "https://www.asco.org/meetings-education/meetings/abstract-submissions": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "curl: (22) The requested URL returned error: 403"
     },
     "https://www.duesseldorfcongress.de/en/dusseldorf-congress-brings-international-eaes-2027-surgical-congress-to-the-state-capital/": {
       "hash": "047a04bc5b39341230c43e0bc14d4a9303f710e0f64d56f1a5ad2bc975f6cab9",
       "last_success": "2026-10-13T06:49:58.284416+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "curl: (22) The requested URL returned error: 404",
       "changed": false,
       "final_url": "https://www.duesseldorfcongress.de/en/dusseldorf-congress-brings-international-eaes-2027-surgical-congress-to-the-state-capital/"
     },
     "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027": {
       "hash": "1cad8df9af497ad4d37194f5b4d2dc633ee1bdc99c4871e2212b740c415e9771",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.esmo.org/meeting-calendar/esmo-breast-cancer-2027"
     },
     "https://www.esmo.org/meeting-calendar/esmo-congress-2027": {
       "hash": "283a58b27cb21cddfa161502c0f4ba26a4f0e2ab08b15af34d776fec3de890de",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.esmo.org/meeting-calendar/esmo-congress-2027"
     },
     "https://www.esmo.org/meeting-calendar/esmo-gastrointestinal-cancers-congress-2027": {
       "hash": "e57ad40c49ef5f42564c57b3eaee3f80522b7336a461182cd2b55e4e5880f5d4",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.esmo.org/meeting-calendar/esmo-gastrointestinal-cancers-congress-2027"
     },
     "https://www.esmo.org/meeting-calendar/esmo-congress-2026": {
       "hash": "d13429c1bcf5925a08769fd0edff990827e86995339355abd74defc740ce7319",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.esmo.org/meeting-calendar/esmo-congress-2026"
     },
     "https://www.essoweb.org/": {
       "hash": "8e67471c5aab3c4e4f4380626777b92c6f3befbf475f816d560160f692b08549",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.essoweb.org/"
     },
     "https://www.europeansurgicalassociation.org/": {
       "hash": "f5f35bf548a2e4f38a4e560a4c8f5fb29543fe5e518782d0757aacbced60a473",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.europeansurgicalassociation.org/"
     },
     "https://www.eurothyroid.com/events/48th-annual-meeting-of-the-european-thyroid-association.html": {
       "hash": "09b48d4dcfba97ec636472ee64c6b7b4e631bc6bd09e7d5279325ba14cae7d6c",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.eurothyroid.com/events/48th-annual-meeting-of-the-european-thyroid-association.html"
     },
     "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/": {
       "hash": "a2a3f46a736ba41e73be65796f6a6c443d1ea56fbff9c958e62883fc7869ac02",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.facs.org/for-medical-professionals/conferences-and-meetings/clinical-congress-2027/"
     },
     "https://www.gbcc.kr/main.asp": {
       "hash": "2a1b8934dedf51b342c715447033bde4012c5c16dce57819b9f9e59dbd67360f",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://gbcc.kr/MainGBCC"
     },
     "https://www.ifso.com/world-congress/": {
       "hash": "6625fbef531c1c8e15166ffe168e19f3a176ab6b70a72e314ae58f5ded8d65a0",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.ifso.com/world-congress/"
     },
     "https://www.igca.info/": {
       "hash": "f992e475d9b998c6b712d818ff34d17993bd2c61c316225f3eb809eddce59540",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.igca.info/"
     },
     "https://www.ihpba.org/19_World-Congress.html": {
       "hash": "2ceac5b62c87a5ed9fe3d99c8c76c238d4b4a2660d53f46289828f58dc6664f2",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.ihpba.org/"
     },
     "https://www.ills2027.com/": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "Empty page or anti-bot response; last good dates retained"
     },
     "https://www.isw2028.com/": {
       "hash": "c2649f28b1fc5dd56d0e331bf20eb0a1ef60d26731ace7d35e5aa97e41bbcf97",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.isw2028.com/"
     },
     "https://www.jgca.jp/english/annualcongress/": {
       "hash": "2ad942a66f2077d92c64395d201395ba1c92122aa159ca780d77c21398193b3e",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.jgca.jp/english/annualcongress/"
     },
     "https://www.jses.or.jp/": {
       "hash": "2155c2441b5dd9080c31b9215c8d8b86f60dfcd8e276c69bccad1c8ac7042d86",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.jses.or.jp/"
     },
     "https://www.sages.org/meetings/": {
-      "hash": "b615b5445b92963a6305e32b27a0f869ba3714b3a16ca9551746cf559b5f376f",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "hash": "9624d24299b3e1247b6a17df6fb5a35f36c5e09a3177058725bdb275e8d65d85",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": false,
+      "changed": true,
       "final_url": "https://www.sages.org/meetings/"
     },
     "https://www.kingca.org/": {
       "hash": "89d44601de93cb0750b04558b83245616f593f38f488f0d26aae7e9bc4d12746",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.kingca.org/html/"
     },
     "https://www.sages.org/meetings/abstracts/": {
       "hash": "d3218d760ba27572c66752fe2d4bc56480e99a1fc49e3b2b760e91a5d456dae2",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.sages.org/meetings/abstracts/"
     },
     "https://www.sages2027.org/": {
       "hash": "211bdd5bdc0c90566e9758ebe9df8698709d824b34fd06da02b546186e64f5ef",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
-      "changed": true,
+      "changed": false,
       "final_url": "https://www.sages2027.org/"
     },
     "https://www.sg-bcc.org/": {
       "hash": "98df45b0f3ad99d5bda41bb73775512305c804cffd138cb644f054d7ed81846f",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://www.sg-bcc.org/"
     },
     "https://www.thyroid.org/": {
-      "hash": "982fdeb8050eb6883eaed47793ea6f6797f31b7466053e96ad5ebefaa833c41c",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "hash": "17115dfe3462f4e0cb8282306bcac1e4bce93c28c9014a8cd6d625fc73ba90f7",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": true,
       "final_url": "https://www.thyroid.org/"
     },
     "https://sso2027.eventscribe.net/aaStatic.asp?SFP=UUVUVVJFUlpAMjY4NzBAQWJzdHJhY3QgU3VibWlzc2lvbg": {
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": "curl: (22) The requested URL returned error: 403"
     },
     "https://thyroidworldcongress.com/abstracts/": {
       "hash": "705949dd2489b84d2840f544d7924761b38e64750c9eff166f05c256c268df17",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://thyroidworldcongress.com/abstracts/"
     },
     "https://www.gbcc.kr/Contents.asp?LoadPage=SubmissionGuideline_2027": {
       "hash": "7aae7b3d3dc50034bb731c229462c005352792ddf574738069d67e2df02a5e1a",
-      "last_success": "2027-01-01T07:00:08.090509+00:00",
-      "last_attempt": "2027-01-01T07:00:08.090509+00:00",
+      "last_success": "2027-01-02T06:30:07.364999+00:00",
+      "last_attempt": "2027-01-02T06:30:07.364999+00:00",
       "error": null,
       "changed": false,
       "final_url": "https://gbcc.kr/Contents?LoadPage=SubmissionGuideline_2027"
     }
   },
   "pending": {},
-  "last_run": "2027-01-01T07:00:08.090509+00:00",
+  "last_run": "2027-01-02T06:30:07.364999+00:00",
   "summary": {
     "sources": 57,
-    "success": 49,
-    "failed": 8,
+    "success": 48,
+    "failed": 9,
     "rules": 46,
     "applied_changes": 0,
     "pending_dates": 0
